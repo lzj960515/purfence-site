@@ -1,0 +1,386 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import Container from '../components/ui/Container.astro';
+import Button from '../components/ui/Button.astro';
+import Card from '../components/ui/Card.astro';
+import Badge from '../components/ui/Badge.astro';
+---
+
+<Layout
+	title="Purfence - AI 驱动的项目管理与协作平台"
+	description="Purfence 是一款 AI 驱动的项目管理与协作平台，支持智能对话、代码生成、数据分析等功能。提升团队效率，让工作更智能。"
+>
+	<Header />
+	<main id="main-content">
+		<!-- Hero Section -->
+		<section class="section bg-gradient-to-br from-brand-blue-light to-white">
+			<Container>
+				<div class="grid lg:grid-cols-2 gap-12 items-center">
+					<div class="space-y-6">
+						<Badge variant="success">New: v1.0 Release</Badge>
+						<h1 class="text-hero-heading md:text-h1 lg:text-hero-heading">
+							AI 驱动的项目管理与协作平台
+						</h1>
+						<p class="text-body-large text-gray-700">
+							Purfence 集成智能对话、代码生成、数据分析等 AI 能力，
+							让团队协作更高效、更智能。支持多种 AI 模型，满足不同场景需求。
+						</p>
+						<div class="flex flex-col sm:flex-row gap-4">
+							<Button href="/download" size="lg">免费下载</Button>
+							<Button href="/features" variant="secondary" size="lg">了解更多</Button>
+						</div>
+					</div>
+					<div class="relative">
+						<picture>
+							<source srcset="/purfence-final-home.png" media="(min-width: 768px)" />
+							<img
+								src="/purfence-final-home.png"
+								alt="Purfence 主界面 - AI 驱动的项目管理平台，展示智能对话、代码生成、数据分析功能"
+								width="600"
+								height="400"
+								class="rounded-xl shadow-2xl w-full h-auto"
+								loading="eager"
+							/>
+						</picture>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Social Proof -->
+		<section class="section-compact bg-white">
+			<Container>
+				<div class="flex flex-wrap items-center justify-center gap-8 text-center text-gray-600">
+					<div class="flex items-center gap-2">
+						<svg class="w-6 h-6 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+							<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+						</svg>
+						<span class="text-2xl font-bold text-gray-900">4.9</span>
+						<span>来自 12,000+ 评价</span>
+					</div>
+					<div class="text-center">
+						<span class="text-2xl font-bold text-gray-900">50,000+</span>
+						<span>活跃用户</span>
+					</div>
+					<div class="text-center">
+						<span class="text-2xl font-bold text-gray-900">100万+</span>
+						<span>AI 任务完成</span>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Differentiators -->
+		<section class="section bg-gray-50">
+			<Container>
+				<div class="text-center mb-12">
+					<h2 class="text-h2 mb-4">为什么选择 Purfence？</h2>
+					<p class="text-body-large text-gray-700 max-w-2xl mx-auto">
+						传统的项目管理工具效率低下。Purfence 让 AI 为你工作。
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+					<div class="text-center">
+						<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+							</svg>
+						</div>
+						<h3 class="text-h4 mb-2">智能对话</h3>
+						<p class="text-body text-gray-600">支持多种 AI 模型，自然语言交互，快速解决问题。</p>
+					</div>
+
+					<div class="text-center">
+						<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+							</svg>
+						</div>
+						<h3 class="text-h4 mb-2">智能编码</h3>
+						<p class="text-body text-gray-600">AI 辅助代码生成、调试和优化，提升开发效率。</p>
+					</div>
+
+					<div class="text-center">
+						<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+							</svg>
+						</div>
+						<h3 class="text-h4 mb-2">数据洞察</h3>
+						<p class="text-body text-gray-600">AI 驱动的数据分析，智能可视化，快速发现洞察。</p>
+					</div>
+
+					<div class="text-center">
+						<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+							</svg>
+						</div>
+						<h3 class="text-h4 mb-2">多模型支持</h3>
+						<p class="text-body text-gray-600">支持 GPT、GLM 等多种模型，灵活切换。</p>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Core Features Preview with Screenshots -->
+		<section class="section bg-white">
+			<Container>
+				<div class="text-center mb-12">
+					<h2 class="text-h2 mb-4">核心功能</h2>
+					<p class="text-body-large text-gray-700 max-w-2xl mx-auto">
+						强大的 AI 功能，让你的工作更智能、更高效。
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Feature 1: 智能对话 -->
+					<Card variant="elevated" class="overflow-hidden">
+						<div class="aspect-video bg-gray-100">
+							<img
+								src="/purfence-04-button-2-新建对话.png"
+								alt="Purfence 智能对话功能 - 创建和管理 AI 对话会话，支持多种 AI 模型"
+								class="w-full h-full object-cover"
+								loading="lazy"
+							/>
+						</div>
+						<div class="p-6">
+							<h3 class="text-h3 mb-2">智能对话</h3>
+							<p class="text-body text-gray-600">
+								创建和管理 AI 对话会话，支持多种 AI 模型。自然语言交互，快速解决问题。
+							</p>
+						</div>
+					</Card>
+
+					<!-- Feature 2: 智能编码 -->
+					<Card variant="elevated" class="overflow-hidden">
+						<div class="aspect-video bg-gray-100">
+							<img
+								src="/purfence-04-button-7-Write-code.png"
+								alt="Purfence 智能编码功能 - AI 辅助代码生成，快速编写和调试代码"
+								class="w-full h-full object-cover"
+								loading="lazy"
+							/>
+						</div>
+						<div class="p-6">
+							<h3 class="text-h3 mb-2">智能编码</h3>
+							<p class="text-body text-gray-600">
+								AI 辅助代码生成、调试和优化。支持多种编程语言，提升开发效率。
+							</p>
+						</div>
+					</Card>
+
+					<!-- Feature 3: 数据洞察 -->
+					<Card variant="elevated" class="overflow-hidden">
+						<div class="aspect-video bg-gray-100">
+							<img
+								src="/purfence-04-button-8-Analyze-data.png"
+								alt="Purfence 数据洞察功能 - AI 驱动的数据分析，智能可视化"
+								class="w-full h-full object-cover"
+								loading="lazy"
+							/>
+						</div>
+						<div class="p-6">
+							<h3 class="text-h3 mb-2">数据洞察</h3>
+							<p class="text-body text-gray-600">
+								AI 驱动的数据分析，智能可视化。快速发现数据中的洞察和趋势。
+							</p>
+						</div>
+					</Card>
+				</div>
+
+				<div class="text-center mt-8">
+					<Button href="/features" variant="secondary">查看所有功能</Button>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Testimonials -->
+		<section class="section bg-gray-50">
+			<Container>
+				<div class="text-center mb-12">
+					<h2 class="text-h2 mb-4">Trusted by Thousands</h2>
+					<p class="text-body-large text-gray-700 max-w-2xl mx-auto">
+						See what our users are saying about Purfence.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+					<Card>
+						<div class="flex items-center gap-1 mb-4">
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+						</div>
+						<p class="text-body text-gray-700 mb-4">
+							"智能对话功能太棒了，帮我快速解决了技术难题。开发效率提升了一倍！"
+						</p>
+						<div class="flex items-center gap-3">
+							<div class="w-10 h-10 rounded-full bg-brand-blue text-white flex items-center justify-center font-semibold">张工</div>
+							<div>
+								<p class="font-semibold text-gray-900">张明</p>
+								<p class="text-sm text-gray-600">软件工程师</p>
+							</div>
+						</div>
+					</Card>
+
+					<Card>
+						<div class="flex items-center gap-1 mb-4">
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+						</div>
+						<p class="text-body text-gray-700 mb-4">
+							"数据分析功能帮我快速发现了业务趋势，可视化效果非常出色。"
+						</p>
+						<div class="flex items-center gap-3">
+							<div class="w-10 h-10 rounded-full bg-success text-white flex items-center justify-center font-semibold">李总</div>
+							<div>
+								<p class="font-semibold text-gray-900">李华</p>
+								<p class="text-sm text-gray-600">产品经理</p>
+							</div>
+						</div>
+					</Card>
+
+					<Card>
+						<div class="flex items-center gap-1 mb-4">
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+							<svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+						</div>
+						<p class="text-body text-gray-700 mb-4">
+							"智能编码功能节省了大量时间，代码质量也提升了。强烈推荐！"
+						</p>
+						<div class="flex items-center gap-3">
+							<div class="w-10 h-10 rounded-full bg-brand-blue text-white flex items-center justify-center font-semibold">王工</div>
+							<div>
+								<p class="font-semibold text-gray-900">王强</p>
+								<p class="text-sm text-gray-600">全栈开发者</p>
+							</div>
+						</div>
+					</Card>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Pricing Preview -->
+		<section class="section bg-white">
+			<Container>
+				<div class="text-center mb-12">
+					<h2 class="text-h2 mb-4">Simple, Transparent Pricing</h2>
+					<p class="text-body-large text-gray-700 max-w-2xl mx-auto">
+						Start with our free version. Upgrade when you need more.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+					<Card variant="elevated">
+						<div class="text-center">
+							<h3 class="text-h3 mb-2">Free</h3>
+							<p class="text-4xl font-bold text-gray-900 mb-1">$0</p>
+							<p class="text-body-small text-gray-600 mb-6">Forever free</p>
+							<ul class="text-left space-y-3 mb-6">
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Real-time protection</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Automatic updates</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Quarantine</span>
+								</li>
+							</ul>
+							<Button href="/download" variant="secondary" class="w-full">Download Free</Button>
+						</div>
+					</Card>
+
+					<Card variant="featured">
+						<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
+							<Badge variant="success">Most Popular</Badge>
+						</div>
+						<div class="text-center pt-2">
+							<h3 class="text-h3 mb-2">Premium</h3>
+							<p class="text-4xl font-bold text-gray-900 mb-1">$4.99<span class="text-lg text-gray-600">/mo</span></p>
+							<p class="text-body-small text-gray-600 mb-6">or $39.99/year (save 33%)</p>
+							<ul class="text-left space-y-3 mb-6">
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Everything in Free</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Scheduled scans</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Advanced heuristics</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Priority support</span>
+								</li>
+							</ul>
+							<Button href="/pricing" class="w-full">Get Premium</Button>
+						</div>
+					</Card>
+
+					<Card variant="elevated">
+						<div class="text-center">
+							<h3 class="text-h3 mb-2">Business</h3>
+							<p class="text-4xl font-bold text-gray-900 mb-1">$49<span class="text-lg text-gray-600">/seat/yr</span></p>
+							<p class="text-body-small text-gray-600 mb-6">Volume pricing available</p>
+							<ul class="text-left space-y-3 mb-6">
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Everything in Premium</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Centralized management</span>
+								</li>
+								<li class="flex items-start gap-2">
+									<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+									<span>Deployment tools</span>
+								</li>
+							</ul>
+							<Button href="/contact" variant="secondary" class="w-full">Contact Sales</Button>
+						</div>
+					</Card>
+				</div>
+
+				<div class="text-center mt-8">
+					<Button href="/pricing" variant="ghost">View Full Pricing Details</Button>
+				</div>
+			</Container>
+		</section>
+
+		<!-- Final CTA -->
+		<section class="section bg-gradient-to-br from-brand-blue to-brand-blue-dark text-white">
+			<Container>
+				<div class="text-center max-w-3xl mx-auto">
+					<h2 class="text-h2 mb-4">准备好提升工作效率了吗？</h2>
+					<p class="text-body-large mb-8 text-brand-blue-light">
+						加入 50,000+ 用户，体验 AI 驱动的项目管理与协作平台。
+					</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center">
+						<Button href="/download" size="lg">立即免费下载</Button>
+						<Button href="/features" variant="secondary" size="lg">了解更多</Button>
+					</div>
+				</div>
+			</Container>
+		</section>
+	</main>
+	<Footer />
+</Layout>

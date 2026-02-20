@@ -1,0 +1,227 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import Container from '../components/ui/Container.astro';
+import Button from '../components/ui/Button.astro';
+import Card from '../components/ui/Card.astro';
+---
+
+<Layout
+	title="功能特性 - Purfence AI 项目管理平台"
+	description="Purfence 提供智能对话、智能编码、数据分析等 AI 功能，支持多种 AI 模型，提升团队协作效率。"
+>
+	<Header />
+	<main id="main-content">
+		<!-- Hero Section -->
+		<section class="section bg-gradient-to-br from-brand-blue-light to-white">
+			<Container>
+				<div class="max-w-3xl mx-auto text-center">
+					<h1 class="text-hero-heading md:text-h1 lg:text-hero-heading mb-6">
+						强大的 AI 功能，零学习成本
+					</h1>
+					<p class="text-body-large text-gray-700">
+						从智能对话到代码生成，Purfence 提供完整的 AI 工作流，让团队协作更高效。
+					</p>
+				</div>
+			</Container>
+		</section>
+
+		<!-- AI 对话功能 -->
+		<section class="section bg-white">
+			<Container>
+				<div class="grid lg:grid-cols-2 gap-12 items-center">
+					<div>
+						<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+							</svg>
+						</div>
+						<h2 class="text-h2 mb-4">AI 智能对话</h2>
+						<p class="text-body-large text-gray-700 mb-6">
+							创建和管理 AI 对话会话，支持多种 AI 模型。自然语言交互，快速解决问题。
+						</p>
+						<ul class="space-y-3 text-body text-gray-600">
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>支持 GPT、GLM 等多种模型</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>历史对话管理，随时回顾</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>自然流畅的对话体验</span>
+							</li>
+						</ul>
+					</div>
+					<div class="relative space-y-4">
+						<img
+							src="/purfence-04-button-2-新建对话.png"
+							alt="Purfence 新建对话界面 - 创建新的 AI 对话会话"
+							width="600"
+							height="400"
+							class="rounded-xl shadow-xl w-full h-auto"
+							loading="lazy"
+						/>
+						<img
+							src="/purfence-04-button-3-历史对话.png"
+							alt="Purfence 历史对话界面 - 管理和回顾历史对话记录"
+							width="600"
+							height="400"
+							class="rounded-xl shadow-xl w-full h-auto"
+							loading="lazy"
+						/>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- 智能编码功能 -->
+		<section class="section bg-gray-50">
+			<Container>
+				<div class="grid lg:grid-cols-2 gap-12 items-center">
+					<div class="order-2 lg:order-1 relative">
+						<img
+							src="/purfence-04-button-7-Write-code.png"
+							alt="Purfence 智能编码界面 - AI 辅助代码生成和调试"
+							width="600"
+							height="400"
+							class="rounded-xl shadow-xl w-full h-auto"
+							loading="lazy"
+						/>
+					</div>
+					<div class="order-1 lg:order-2">
+						<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+							</svg>
+						</div>
+						<h2 class="text-h2 mb-4">智能编码</h2>
+						<p class="text-body-large text-gray-700 mb-6">
+							AI 辅助代码生成、调试和优化。支持多种编程语言，大幅提升开发效率。
+						</p>
+						<ul class="space-y-3 text-body text-gray-600">
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>智能代码补全和生成</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>代码调试和错误修复</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>支持 Python、JavaScript、Java 等多种语言</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- 数据分析功能 -->
+		<section class="section bg-white">
+			<Container>
+				<div class="grid lg:grid-cols-2 gap-12 items-center">
+					<div>
+						<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+							</svg>
+						</div>
+						<h2 class="text-h2 mb-4">数据洞察</h2>
+						<p class="text-body-large text-gray-700 mb-6">
+							AI 驱动的数据分析，智能可视化。快速发现数据中的洞察和趋势。
+						</p>
+						<ul class="space-y-3 text-body text-gray-600">
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>智能数据分析和解读</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>自动生成可视化图表</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>支持 CSV、Excel 等多种数据格式</span>
+							</li>
+						</ul>
+					</div>
+					<div class="relative">
+						<img
+							src="/purfence-04-button-8-Analyze-data.png"
+							alt="Purfence 数据分析界面 - AI 驱动的数据分析和可视化"
+							width="600"
+							height="400"
+							class="rounded-xl shadow-xl w-full h-auto"
+							loading="lazy"
+						/>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- 多模型支持 -->
+		<section class="section bg-gray-50">
+			<Container>
+				<div class="grid lg:grid-cols-2 gap-12 items-center">
+					<div class="order-2 lg:order-1 relative">
+						<img
+							src="/purfence-04-button-5-GLM.png"
+							alt="Purfence 多模型支持界面 - 支持切换不同的 AI 模型"
+							width="600"
+							height="400"
+							class="rounded-xl shadow-xl w-full h-auto"
+							loading="lazy"
+						/>
+					</div>
+					<div class="order-1 lg:order-2">
+						<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-blue-light text-brand-blue mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+							</svg>
+						</div>
+						<h2 class="text-h2 mb-4">多模型支持</h2>
+						<p class="text-body-large text-gray-700 mb-6">
+							支持 GPT、GLM、Claude 等多种主流 AI 模型。根据需求灵活切换，获得最佳结果。
+						</p>
+						<ul class="space-y-3 text-body text-gray-600">
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>支持 GPT-4、GPT-3.5</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>支持 GLM-4、GLM-3</span>
+							</li>
+							<li class="flex items-start gap-2">
+								<svg class="w-5 h-5 text-success flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+								<span>一键切换，无需重新配置</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</Container>
+		</section>
+
+		<!-- CTA -->
+		<section class="section bg-brand-blue text-white">
+			<Container>
+				<div class="text-center max-w-3xl mx-auto">
+					<h2 class="text-h2 mb-4">准备好体验 AI 工作流了吗？</h2>
+					<p class="text-body-large mb-8">
+						立即下载 Purfence，开启智能项目管理和协作新体验。
+					</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center">
+						<Button href="/download" size="lg">立即下载</Button>
+						<Button href="/pricing" variant="secondary" size="lg">查看定价</Button>
+					</div>
+				</div>
+			</Container>
+		</section>
+	</main>
+	<Footer />
+</Layout>

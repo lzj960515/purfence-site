@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#E8F4FC"/>
+  <rect x="50" y="50" width="500" height="300" rx="8" fill="white" stroke="#0F4C81" stroke-width="2"/>
+  <circle cx="100" cy="100" r="20" fill="#00C853"/>
+  <text x="140" y="108" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F4C81">Real-Time Protection</text>
+  <rect x="80" y="140" width="200" height="24" rx="4" fill="#E5E7EB"/>
+  <rect x="80" y="180" width="160" height="24" rx="4" fill="#E5E7EB"/>
+  <rect x="80" y="220" width="180" height="24" rx="4" fill="#E5E7EB"/>
+  <text x="300" y="320" font-family="Arial, sans-serif" font-size="14" fill="#6B7280">Purfence Dashboard</text>
+</svg>

@@ -1,0 +1,27 @@
+---
+interface Props {
+	size?: 'sm' | 'md' | 'lg' | 'xl' | 'full';
+	class?: string;
+	[attr: string]: any;
+}
+
+const {
+	size = 'lg',
+	class: className = '',
+	...rest
+} = Astro.props;
+
+const sizeClasses = {
+	sm: 'max-w-3xl',
+	md: 'max-w-5xl',
+	lg: 'max-w-7xl',
+	xl: 'max-w-8xl',
+	full: 'max-w-full',
+};
+
+const containerClasses = `container ${sizeClasses[size]} ${className}`.trim();
+---
+
+<div class={containerClasses} {...rest}>
+	<slot />
+</div>

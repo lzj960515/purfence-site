@@ -1,0 +1,55 @@
+---
+interface Props {
+	variant?: 'primary' | 'secondary' | 'ghost' | 'destructive';
+	size?: 'sm' | 'md' | 'lg';
+	href?: string;
+	type?: 'button' | 'submit' | 'reset';
+	disabled?: boolean;
+	class?: string;
+	[attr: string]: any;
+}
+
+const {
+	variant = 'primary',
+	size = 'md',
+	href,
+	type = 'button',
+	disabled = false,
+	class: className = '',
+	...rest
+} = Astro.props;
+
+// Base classes
+const baseClasses = 'btn';
+
+// Variant classes
+const variantClasses = {
+	primary: 'btn-primary',
+	secondary: 'btn-secondary',
+	ghost: 'btn-ghost',
+	destructive: 'btn-destructive',
+};
+
+// Size classes
+const sizeClasses = {
+	sm: 'btn-sm',
+	md: 'btn-md',
+	lg: 'btn-lg',
+};
+
+// Combine classes
+const buttonClasses = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${className}`.trim();
+
+// Render as link or button
+const isLink = Boolean(href);
+---
+
+{isLink ? (
+	<a href={href} class={buttonClasses} {...rest} aria-disabled={disabled}>
+		<slot />
+	</a>
+) : (
+	<button type={type} class={buttonClasses} disabled={disabled} {...rest}>
+		<slot />
+	</button>
+)}
