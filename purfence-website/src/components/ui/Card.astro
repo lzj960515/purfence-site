@@ -1,0 +1,25 @@
+---
+interface Props {
+	variant?: 'default' | 'elevated' | 'featured';
+	class?: string;
+	[attr: string]: any;
+}
+
+const {
+	variant = 'default',
+	class: className = '',
+	...rest
+} = Astro.props;
+
+const variantClasses = {
+	default: 'card',
+	elevated: 'card-elevated',
+	featured: 'card-featured',
+};
+
+const cardClasses = `${variantClasses[variant]} ${className}`.trim();
+---
+
+<article class={cardClasses} {...rest}>
+	<slot />
+</article>
